@@ -1,0 +1,214 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background: #0f0f14;
+  color: #eee;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+nav {
+  display: flex;
+  gap: 8px;
+  padding: 14px 18px;
+  background: #16161f;
+  border-bottom: 1px solid #262633;
+}
+
+nav a {
+  color: #aaa;
+  text-decoration: none;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+nav a.active {
+  background: #5b5bf0;
+  color: #fff;
+}
+
+main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  max-width: 720px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+h1 {
+  font-size: 18px;
+  margin: 4px 0 12px;
+  color: #999;
+  font-weight: 600;
+}
+
+.notice {
+  font-size: 12px;
+  color: #777;
+  margin-bottom: 12px;
+}
+
+#messages {
+  flex: 1;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 8px 4px 16px;
+}
+
+.msg {
+  max-width: 75%;
+  padding: 8px 12px;
+  border-radius: 14px;
+  background: #1f1f2b;
+  word-wrap: break-word;
+}
+
+.msg.me {
+  align-self: flex-end;
+  background: #5b5bf0;
+  color: #fff;
+}
+
+.msg .meta {
+  font-size: 11px;
+  opacity: 0.6;
+  margin-bottom: 2px;
+}
+
+.empty {
+  text-align: center;
+  color: #555;
+  margin-top: 40px;
+  font-size: 14px;
+}
+
+form#chatForm {
+  display: flex;
+  gap: 8px;
+  padding-top: 8px;
+  border-top: 1px solid #262633;
+}
+
+input[type="text"], textarea {
+  flex: 1;
+  background: #1a1a24;
+  border: 1px solid #2a2a3a;
+  color: #eee;
+  border-radius: 20px;
+  padding: 10px 16px;
+  font-size: 14px;
+  outline: none;
+}
+
+input[type="text"]:focus, textarea:focus {
+  border-color: #5b5bf0;
+}
+
+button {
+  background: #5b5bf0;
+  color: #fff;
+  border: none;
+  border-radius: 20px;
+  padding: 10px 18px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button:hover { background: #4a4ae0; }
+
+#nameModal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#nameModal .box {
+  background: #1a1a24;
+  padding: 24px;
+  border-radius: 12px;
+  width: 280px;
+  text-align: center;
+}
+
+#nameModal .box p {
+  margin-top: 0;
+  font-size: 14px;
+  color: #aaa;
+}
+
+#nameModal input {
+  width: 100%;
+  margin-bottom: 12px;
+}
+
+.hidden { display: none !important; }
+
+/* Memories page */
+#uploadForm {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background: #16161f;
+  padding: 14px;
+  border-radius: 12px;
+  margin-bottom: 16px;
+}
+
+input[type="file"] {
+  color: #ccc;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  gap: 10px;
+}
+
+.photo-card {
+  position: relative;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #1a1a24;
+}
+
+.photo-card img {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+  display: block;
+}
+
+.photo-card .caption {
+  font-size: 12px;
+  padding: 6px 8px;
+  color: #ccc;
+}
+
+.photo-card .del {
+  position: absolute;
+  top: 4px;
+  right: 4px;
+  background: rgba(0,0,0,0.6);
+  border-radius: 50%;
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 12px;
+  color: #fff;
+  border: none;
+}

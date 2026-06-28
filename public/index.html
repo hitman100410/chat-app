@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chat</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="nameModal">
+  <div class="box">
+    <p>What's your name?</p>
+    <input type="text" id="nameInput" placeholder="Your name" maxlength="40">
+    <button id="nameSubmit">Continue</button>
+  </div>
+</div>
+
+<nav>
+  <a href="index.html" class="active">Chat</a>
+  <a href="memories.html">Memories</a>
+</nav>
+
+<main>
+  <h1>Messages</h1>
+  <div class="notice">Messages disappear automatically 10 minutes after they're sent.</div>
+  <div id="messages"></div>
+  <form id="chatForm">
+    <input type="text" id="textInput" placeholder="Type a message..." autocomplete="off" maxlength="2000">
+    <button type="submit">Send</button>
+  </form>
+</main>
+
+<script src="chat.js"></script>
+</body>
+</html>

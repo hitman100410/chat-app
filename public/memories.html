@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Memories</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <a href="index.html">Chat</a>
+  <a href="memories.html" class="active">Memories</a>
+</nav>
+
+<main>
+  <h1>Memories</h1>
+  <div class="notice">Photos stay here forever (no auto-delete).</div>
+
+  <form id="uploadForm">
+    <input type="file" id="fileInput" accept="image/*" multiple>
+    <input type="text" id="captionInput" placeholder="Caption (optional)" maxlength="200">
+    <button type="submit">Upload</button>
+  </form>
+
+  <div class="gallery" id="gallery"></div>
+</main>
+
+<script src="memories.js"></script>
+</body>
+</html>
